@@ -1,0 +1,19 @@
+﻿@model List<TestAplication.WebTester.Models.Products>
+
+@{
+    ViewData["Title"] = "Home";
+    var products = Model;
+}
+
+<h1>Product Details</h1>
+
+@{
+    foreach (var product in Model)
+    {
+        <div>
+            <h2>@product.Name</h2>
+            <p>Price: @product.Price</p>
+            <p>Description: @product.Description</p>
+        </div>
+    }
+}
